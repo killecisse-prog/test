@@ -1,0 +1,5 @@
+{
+  "name": "Bridges 2026",
+  "description": "A financial dashboard that visualizes Google Sheet data, providing filterable graphs and AI-powered insights.",
+  "requestFramePermissions": []
+}
